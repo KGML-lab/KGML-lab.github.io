@@ -1,6 +1,17 @@
+{% comment %}
+  Keep the lab news centered on student/group achievements. Retain historical PI-only source records, but exclude them from both news lists.
+{% endcomment %}
+{% assign pi_only_files = "aaai_senior_member_talk_2026.md,agu_invited_talk_2025.md,frontiers_genai_2026.md,genai_science_engineering_2026.md,icdm_keynote_2025.md,kaai_talk_2026.md,kg_genai_npj_2026.md,kgml_bridge_2026.md,kgml_bridge_2027.md,leaf_seminar_2025.md,parsciml_symposium_2026.md,sdm_program_chair_2026.md,siemens_talk_2026.md,sura_panel_2026.md" | split: "," %}
+{% assign lab_news = "" | split: "," %}
+{% for item in site.news %}
+  {% assign filename = item.path | split: "/" | last %}
+  {% unless pi_only_files contains filename or item.pi_only %}
+    {% assign lab_news = lab_news | push: item %}
+  {% endunless %}
+{% endfor %}
 <div class="news">
-  {% if site.news != blank %}
-    {% assign news_size = site.news | size %}
+  {% if lab_news != blank %}
+    {% assign news_size = lab_news | size %}
     <div
       class="table-responsive"
       {% if include.limit and site.announcements.scrollable and news_size > 3 %}
@@ -8,7 +19,7 @@
       {% endif %}
     >
       <table class="table table-sm table-borderless">
-        {% assign news = site.news | reverse %}
+        {% assign news = lab_news | reverse %}
         {% if include.limit and site.announcements.limit %}
           {% assign news_limit = site.announcements.limit %}
         {% else %}
