@@ -12,31 +12,6 @@ profiles:
   # and create one content file for each profile inside _pages/   
   - align: left
     type: student
-    name: Medha Sawhney
-    image: MedhaSawhney.jpg
-    degree: PhD Student
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:sawhney.medha@gmail.com" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://sawhney-medha.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-            <a href="https://www.linkedin.com/in/medha-sawhney" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/medha_sawhney" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: student
     name: Mridul Khurana
     degree: PhD Student
     image: Mridul-Khurana_upd.jpg
@@ -63,7 +38,7 @@ profiles:
   - align: left
     type: student
     name: Kazi Sajeed Mehrab
-    degree: PhD Student
+    degree: PhD Student (Co-advised by Chris Thomas)
     image: Kazi-Sajeed-Mehrab_upd.jpg
     content: about/about_sepideh.md
     image_circular: false # crops the image to make it circular
@@ -190,17 +165,65 @@ profiles:
 
   - align: left
     type: student
+    name: Nikhil Dhiman
+    degree: PhD Student (Co-advised by T.M. Murali)
+    image: sample_img.jpg
+    content: about/about_sepideh.md
+    image_circular: false
+
+  - align: left
+    type: student
+    name: Suhrid Das
+    degree: PhD Student (Co-advised by Xuan Liu)
+    image: sample_img.jpg
+    content: about/about_sepideh.md
+    image_circular: false
+
+  - align: left
+    type: student
+    name: Sneha Aggarwal
+    degree: MS Student (Co-advised by T.M. Murali)
+    image: sample_img.jpg
+    content: about/about_sepideh.md
+    image_circular: false
+
+  - align: left
+    type: alumni
+    name: Medha Sawhney
+    image: MedhaSawhney.jpg
+    degree: PhD, 2026
+    now: Apple Research
+    content: about/about_sepideh.md
+    image_circular: false # crops the image to make it circular
+    more_info: >
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
+        <p style="margin: 0;">
+          <a href="mailto:sawhney.medha@gmail.com" style="text-decoration: none; color: #D44638; margin: 0 10px;">
+            <i class="fas fa-envelope" style="font-size: 24px;"></i>
+          </a>
+          <a href="https://sawhney-medha.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
+            <i class="fas fa-globe" style="font-size: 24px;"></i>
+          </a>
+            <a href="https://www.linkedin.com/in/medha-sawhney" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
+            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
+          </a>
+          <a href="https://twitter.com/medha_sawhney" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
+            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
+          </a>
+        </p>
+      </div>
+
+  - align: left
+    type: alumni
     name: Blessy Antony
-    degree: PhD Student (Co-advised by Anuj Karpatne)
+    degree: PhD, 2025
+    now: Postdoctoral Fellow, COMPASS Center, Virginia Tech
     image: BlessyAntony_upd.jpg
     content: about/about_sepideh.md
     image_circular: false # crops the image to make it circular
     more_info: >
       <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
         <p style="margin: 0;">
-          <a href="mailto:sepidehfatemi@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
           <a href="https://www.linkedin.com/in/blessyantony9/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
             <i class="fas fa-globe" style="font-size: 24px;"></i>
           </a>
@@ -407,10 +430,10 @@ profiles:
     more_info: >
       <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
         <p style="margin: 0;">
-          <a href="mailto:karpatne@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
+          <a href="mailto:akarpatne@ufl.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
             <i class="fas fa-envelope" style="font-size: 24px;"></i>
           </a>
-          <a href="https://people.cs.vt.edu/karpatne/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
+          <a href="https://karpatne.ece.ufl.edu/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
             <i class="fas fa-globe" style="font-size: 24px;"></i>
           </a>
           <a href="https://x.com/anujkarpatne" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
