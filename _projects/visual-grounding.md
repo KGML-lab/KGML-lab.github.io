@@ -9,6 +9,12 @@ category: work
 
 Visual grounding means locating the part of an image that a phrase describes. We study how multimodal large language models locate objects and their parts, and how vision transformers identify features that distinguish similar species.
 
+### Ongoing Project
+
+#### Self-refinement in Multimodal LLMs with Reinforcement Learning
+
+We are studying how self-refinement through reasoning can enable multimodal LLMs to obtain better visual grounding.
+
 ### Papers
 <div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
     <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://arxiv.org/pdf/2607.15374#page=1">
