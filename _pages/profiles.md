@@ -51,12 +51,20 @@ profiles:
           <a href="https://sajeedmehrab.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
             <i class="fas fa-globe" style="font-size: 24px;"></i>
           </a>
+          <a href="https://www.linkedin.com/in/ksmehrab/" aria-label="LinkedIn" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
+            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
+          </a>
+          <a href="https://scholar.google.com/citations?user=rdh3gVMAAAAJ&amp;hl=en" aria-label="Google Scholar" style="text-decoration: none; color: #4285F4; margin: 0 10px;">
+            <i class="ai ai-google-scholar" style="font-size: 24px;"></i>
+          </a>
+          <!-- Previous LinkedIn link and placeholder X link
                     <a href="https://www.linkedin.com/in/kazi-sajeed-mehrab-934108168/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
             <i class="fab fa-linkedin" style="font-size: 24px;"></i>
           </a>
           <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
             <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
           </a>
+          -->
         </p>
       </div>
 
