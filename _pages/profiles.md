@@ -46,9 +46,6 @@ profiles:
     more_info: >
       <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
         <p style="margin: 0;">
-          <a href="mailto:ksmehrab@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
           <a href="https://sajeedmehrab.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
             <i class="fas fa-globe" style="font-size: 24px;"></i>
           </a>
