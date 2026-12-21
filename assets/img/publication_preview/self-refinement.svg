@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 166" role="img" aria-labelledby="title">
+  <title id="title">Revising a bounding box from the whole mug to its handle</title>
+  <defs>
+    <g id="mug">
+      <ellipse cx="60" cy="101" rx="47" ry="6" fill="#d8e2ea"/>
+      <path d="M80 37h10a19 19 0 0 1 0 38H80" fill="none" stroke="#34678c" stroke-width="10"/>
+      <path d="M15 24h70v55q0 21-20 21H35q-20 0-20-21z" fill="#548cb4"/>
+      <path d="M23 42v32q0 15 10 16" fill="none" stroke="#91bad6" stroke-width="5" stroke-linecap="round"/>
+      <ellipse cx="50" cy="24" rx="35" ry="9" fill="#a2c7df"/>
+      <ellipse cx="50" cy="24" rx="29" ry="6" fill="#264b68"/>
+    </g>
+  </defs>
+  <rect width="300" height="166" rx="12" fill="#f2f6fa"/>
+  <use href="#mug" x="6" y="10"/>
+  <use href="#mug" x="166" y="10"/>
+  <g fill="none" stroke-width="4">
+    <rect x="14" y="18" width="113" height="100" stroke="#b84e12" stroke-dasharray="9 5"/>
+    <path d="M135 68h26m-10-10 10 10-10 10" stroke="#25415f" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="246" y="35" width="41" height="62" stroke="#008461"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="20" fill="#203e59">
+    <text x="70" y="148">Initial box</text>
+    <text x="228" y="148">Revised box</text>
+  </g>
+</svg>
