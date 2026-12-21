@@ -1,19 +1,41 @@
 ---
 layout: page
 title: Visual Grounding in Multimodal LLMs
+description: We study how multimodal large language models locate objects and their parts from phrases such as “the mug’s handle.”
 img: assets/img/visual-grounding.png
 importance: 1
 related_publications: false
 category: work
+ongoing_projects:
+  - title: Self-refinement in Multimodal LLMs with Reinforcement Learning
+    thumbnail: /assets/img/publication_preview/self-refinement.svg
+    alt: A model revises a box around a mug to enclose just the handle.
+    caption: We study whether reinforcement learning can improve visual grounding by teaching multimodal LLMs to reason about how well a predicted box matches the request and revise it when needed.
 ---
 
+{% comment %}
 Visual grounding means locating the part of an image that a phrase describes. We study how multimodal large language models locate objects and their parts, and how vision transformers identify features that distinguish similar species.
+{% endcomment %}
 
 ### Ongoing Project
 
+{% comment %}
 #### Self-refinement in Multimodal LLMs with Reinforcement Learning
 
 We are studying how self-refinement through reasoning can enable multimodal LLMs to obtain better visual grounding.
+{% endcomment %}
+
+{% for project in page.ongoing_projects %}
+<div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
+    {% if project.thumbnail %}
+    <img class="flex-shrink-0 mb-2 mb-sm-0" src="{{ project.thumbnail | relative_url }}" alt="{{ project.alt | escape }}" width="150" style="margin-right: 20px; height: auto;">
+    {% endif %}
+    <div>
+        <h4 style="margin: 0 0 4px; font-size: 16px;">{{ project.title | escape }}</h4>
+        <p style="margin: 0; font-size: 14px;">{{ project.caption | escape }}</p>
+    </div>
+</div>
+{% endfor %}
 
 ### Papers
 <div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
@@ -31,6 +53,7 @@ We are studying how self-refinement through reasoning can enable multimodal LLMs
     </div>
 </div>
 
+{% comment %}
 <div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
     <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chowdhury_Prompt-CAM_Making_Vision_Transformers_Interpretable_for_Fine-Grained_Analysis_CVPR_2025_paper.pdf#page=7">
         <img src="/assets/img/publication_preview/prompt-cam-attention.png" alt="Bird and dog photos beside attention maps highlighting their distinguishing features" width="150" style="height: auto;">
@@ -45,3 +68,4 @@ We are studying how self-refinement through reasoning can enable multimodal LLMs
         </p>
     </div>
 </div>
+{% endcomment %}
