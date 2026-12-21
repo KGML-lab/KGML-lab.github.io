@@ -1,455 +1,82 @@
 ---
-layout: profiles
+layout: page
 permalink: /people/
 title: Team
-# description:
 nav: true
 nav_order: 7
-
-
-profiles:
-  # if you want to include more than one profile, just replicate the following block
-  # and create one content file for each profile inside _pages/   
-  - align: left
-    type: student
-    name: Mridul Khurana
-    degree: PhD Student
-    image: Mridul-Khurana_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:mridul@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://mridulk97.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/mridulk97" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://x.com/mridulk97" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: student
-    name: Kazi Mehrab
-    full_name: Kazi Sajeed Mehrab
-    degree: PhD Student (Co-advised by Chris Thomas)
-    image: Kazi-Sajeed-Mehrab_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="https://sajeedmehrab.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/ksmehrab/" aria-label="LinkedIn" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://scholar.google.com/citations?user=rdh3gVMAAAAJ&amp;hl=en" aria-label="Google Scholar" style="text-decoration: none; color: #4285F4; margin: 0 10px;">
-            <i class="ai ai-google-scholar" style="font-size: 24px;"></i>
-          </a>
-          <!-- Previous LinkedIn link and placeholder X link
-                    <a href="https://www.linkedin.com/in/kazi-sajeed-mehrab-934108168/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-          -->
-        </p>
-      </div>
-
-  - align: left
-    type: student
-    name: Abhilash Neog
-    degree: PhD Student
-    image: Abhilash-Neog_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:abhilash22@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://abhilash-neog.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/abhilash-neog-2021/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/neog_abhilashh" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-
-  - align: left
-    type: student
-    name: Snehal More
-    image: SnehalMore.jpg
-    degree: PhD Candidate (Co-advised by Randolph H Wynne)
-    content: about/about_snehal.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:snehals.more@gmail.com" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/snehal-more/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-            <a href="https://www.linkedin.com/in/snehal-more/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/snehal_sm" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  
-  
-  - align: left
-    type: student
-    name: Amartya Dutta
-    degree: PhD Student (Co-advised by T. Murali)
-    image: Amartya-Dutta_upd.png
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:amartya@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://katameronin.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/amartyad/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://x.com/amadutx" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: student
-    name: Sepideh Fatemi
-    degree: PhD Student
-    image: SepidehFatemi_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:sepidehfatemi@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://yourwebsite.com" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/sepideh-fatemi-046840169/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: student
-    name: Nikhil Dhiman
-    degree: PhD Student (Co-advised by T.M. Murali)
-    image: sample_img.jpg
-    content: about/about_sepideh.md
-    image_circular: false
-
-  - align: left
-    type: student
-    name: Suhrid Das
-    degree: PhD Student (Co-advised by Xuan Liu)
-    image: sample_img.jpg
-    content: about/about_sepideh.md
-    image_circular: false
-
-  - align: left
-    type: student
-    name: Sneha Aggarwal
-    degree: MS Student (Co-advised by T.M. Murali)
-    image: sample_img.jpg
-    content: about/about_sepideh.md
-    image_circular: false
-
-  - align: left
-    type: alumni
-    name: Medha Sawhney
-    image: MedhaSawhney.jpg
-    degree: PhD, 2026
-    now: Apple Research
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:sawhney.medha@gmail.com" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://sawhney-medha.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-            <a href="https://www.linkedin.com/in/medha-sawhney" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/medha_sawhney" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: alumni
-    name: Blessy Antony
-    degree: PhD, 2025
-    now: Postdoctoral Fellow, COMPASS Center, Virginia Tech
-    image: BlessyAntony_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="https://www.linkedin.com/in/blessyantony9/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/blessyantony9/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/blessyantony9/" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  
-  - align: left
-    type: alumni
-    name: Jie Bu
-    degree: PhD, 2023
-    now: MLE, Apple
-    image: Jie_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:jayroxis@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://bit.ly/3h3GvFs" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-            <a href="https://www.linkedin.com/in/jie-bu-420692194" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: alumni
-    name: Mohannad Elhamod
-    degree: PhD, 2023
-    now: Clinical Assistant Professor, Boston University
-    image: Moe.png
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:elhamod@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://wordpress.cs.vt.edu/elhamod/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/mohannadelhamod" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/ElhamodMohannad" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: alumni
-    name: Naveen Gupta
-    degree: MS, 2023
-    now: MLE, SLB
-    image: NaveenGupta_pic_upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:naveengupta@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-        <!--   <a href="https://wordpress.cs.vt.edu/elhamod/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a> -->
-                    <a href="https://www.linkedin.com/in/naveengupta1729" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-         <!--  <a href="https://twitter.com/ElhamodMohannad" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a> -->
-        </p>
-      </div>
-
-  - align: left
-    type: alumni
-    name: Arka Daw
-    degree: PhD, 2023
-    now: Applied Scientist, Amazon
-    image: Arka_pic-upd.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:dawa@ornl.gov" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://people.cs.vt.edu/darka/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/arka-daw/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/arkadaw_" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-
-  - align: left
-    type: alumni
-    name: M Maruf
-    image: maruf_upd.jpg
-    degree: PhD, 2024
-    now: Applied Scientist, Amazon
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:marufm@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://sammarfy.github.io/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-            <a href="https://www.linkedin.com/in/samu14792" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-
-          <a href="https://twitter.com/sammarfy" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-      
-  - align: left
-    type: alumni
-    name: Harishbabu Manogaran
-    degree: MS, 2024
-    now: ML Engineer
-    image: Harish-Babu-Manogaran.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:harishbabu@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://yourwebsite.com" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/harish-babu-m/" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: alumni
-    name: Aanish Pradhan
-    degree: MS, 2025
-    image: sample_img.jpg
-    content: about/about_sepideh.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:aanishp01@vt.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://aanish-pradhan.github.io" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-                    <a href="https://www.linkedin.com/in/aanishpradhan" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://twitter.com/yourprofile" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-  - align: left
-    type: faculty
-    name: Anuj Karpatne
-    image: AK_pic2.jpg
-    content: Anuj_Karpatne.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%;">
-        <p style="margin: 0;">
-          <a href="mailto:akarpatne@ufl.edu" style="text-decoration: none; color: #D44638; margin: 0 10px;">
-            <i class="fas fa-envelope" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://karpatne.ece.ufl.edu/" style="text-decoration: none; color: #0a7cdb; margin: 0 10px;">
-            <i class="fas fa-globe" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://x.com/anujkarpatne" style="text-decoration: none; color: #1DA1F2; margin: 0 10px;">
-            <i class="fab fa-twitter-square" style="font-size: 24px;"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/anuj-karpatne-a816281b" style="text-decoration: none; color: #0077b5; margin: 0 10px;">
-            <i class="fab fa-linkedin" style="font-size: 24px;"></i>
-          </a>
-        </p>
-      </div>
-
-
 ---
+
+<style>
+.kgml-team { --kgml-border: var(--global-divider-color, #dcdcdc); }
+.kgml-team h2 { margin: 2rem 0 1.15rem; }
+.kgml-faculty { display:flex; flex-wrap:wrap; align-items:center; gap:1.5rem; padding-bottom:1.5rem; border-bottom:1px solid var(--kgml-border); }
+.kgml-faculty img { width:150px; height:175px; object-fit:cover; object-position:center 30%; border-radius:6px; }
+.kgml-faculty-details { flex:1 1 235px; }
+.kgml-faculty-details h3 { margin:0 0 .35rem; font-weight:600; }
+.kgml-faculty-details p { margin:0 0 .3rem; }
+.kgml-people-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; }
+.kgml-person { display:flex; flex-direction:column; align-items:center; text-align:center; padding:1.25rem .75rem; border:1px solid var(--kgml-border); border-radius:7px; min-width:0; }
+.kgml-portrait { width:112px; height:112px; object-fit:cover; object-position:center 28%; border-radius:50%; margin-bottom:.85rem; }
+.kgml-initials { display:flex; align-items:center; justify-content:center; background:var(--global-code-bg-color,#f1f1f1); font-size:1.55rem; color:var(--global-text-color); font-weight:500; }
+.kgml-person-name { font-size:1.03rem; font-weight:600; line-height:1.25; margin-bottom:.3rem; }
+.kgml-person-meta { font-size:.89rem; line-height:1.4; color:var(--global-text-color-light,#6c757d); }
+.kgml-first-employment { font-size:.9rem; line-height:1.4; margin-top:.5rem; }
+.kgml-first-employment span { font-weight:500; }
+.kgml-person-links { display:flex; gap:.9rem; justify-content:center; flex-wrap:wrap; margin-top:.65rem; font-size:1.1rem; }
+.kgml-person-links a { color:var(--global-text-color,inherit); text-decoration:none; }
+.kgml-person-links a:hover, .kgml-person-links a:focus { color:var(--global-theme-color); }
+.kgml-masters-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); column-gap:1.5rem; }
+.kgml-master { padding:1rem 0; border-bottom:1px solid var(--kgml-border); }
+.kgml-master .kgml-person-links { justify-content:flex-start; }
+@media(max-width:480px) { .kgml-people-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; } .kgml-person { padding:.85rem .4rem; } .kgml-portrait { width:86px; height:86px; } }
+</style>
+
+<div class="kgml-team">
+  <h2>Faculty</h2>
+  <div class="kgml-faculty">
+    <a href="https://karpatne.ece.ufl.edu/"><img src="https://anujkarpatne.github.io/assets/img/2026_Karpatne_AK_UF_pic.jpg" alt="Anuj Karpatne"></a>
+    <div class="kgml-faculty-details">
+      <h3><a href="https://karpatne.ece.ufl.edu/">Anuj Karpatne</a></h3>
+      <p>Professor, Electrical and Computer Engineering</p>
+      <p>Assistant Director, AI &amp; Informatics Research Institute (AIIRI)</p>
+      <p>University of Florida</p>
+      <div style="display:flex;justify-content:flex-start;"><div class="kgml-person-links"><a href="mailto:akarpatne@ufl.edu" aria-label="Anuj Karpatne — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://karpatne.ece.ufl.edu/" aria-label="Anuj Karpatne — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://x.com/anujkarpatne" aria-label="Anuj Karpatne — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/anuj-karpatne-a816281b" aria-label="Anuj Karpatne — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div>
+    </div>
+  </div>
+  <h2>Current Students</h2>
+  <div class="kgml-people-grid">
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Mridul-Khurana_upd.jpg' | relative_url }}" alt="Mridul Khurana" loading="lazy"><div class="kgml-person-name">Mridul Khurana</div><div class="kgml-person-meta">PhD student<br>Virginia Tech</div><div class="kgml-person-links"><a href="mailto:mridul@vt.edu" aria-label="Mridul Khurana — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://mridulk97.github.io/" aria-label="Mridul Khurana — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/mridulk97" aria-label="Mridul Khurana — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://x.com/mridulk97" aria-label="Mridul Khurana — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Kazi-Sajeed-Mehrab_upd.jpg' | relative_url }}" alt="Kazi Mehrab" loading="lazy"><div class="kgml-person-name">Kazi Mehrab</div><div class="kgml-person-meta">PhD student<br>Virginia Tech</div><div class="kgml-person-meta">Co-advised with Chris Thomas</div><div class="kgml-person-links"><a href="https://sajeedmehrab.github.io/" aria-label="Kazi Mehrab — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/ksmehrab/" aria-label="Kazi Mehrab — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://scholar.google.com/citations?user=rdh3gVMAAAAJ&amp;hl=en" aria-label="Kazi Mehrab — Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Abhilash-Neog_upd.jpg' | relative_url }}" alt="Abhilash Neog" loading="lazy"><div class="kgml-person-name">Abhilash Neog</div><div class="kgml-person-meta">PhD student<br>Virginia Tech</div><div class="kgml-person-links"><a href="mailto:abhilash22@vt.edu" aria-label="Abhilash Neog — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://abhilash-neog.github.io/" aria-label="Abhilash Neog — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/abhilash-neog-2021/" aria-label="Abhilash Neog — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/neog_abhilashh" aria-label="Abhilash Neog — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/SnehalMore.jpg' | relative_url }}" alt="Snehal More" loading="lazy"><div class="kgml-person-name">Snehal More</div><div class="kgml-person-meta">PhD candidate<br>Virginia Tech</div><div class="kgml-person-meta">Co-advised with Randolph H. Wynne</div><div class="kgml-person-links"><a href="mailto:snehals.more@gmail.com" aria-label="Snehal More — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/snehal-more/" aria-label="Snehal More — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/snehal_sm" aria-label="Snehal More — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Amartya-Dutta_upd.png' | relative_url }}" alt="Amartya Dutta" loading="lazy"><div class="kgml-person-name">Amartya Dutta</div><div class="kgml-person-meta">PhD student<br>Virginia Tech</div><div class="kgml-person-meta">Co-advised with T.M. Murali</div><div class="kgml-person-links"><a href="mailto:amartya@vt.edu" aria-label="Amartya Dutta — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://katameronin.github.io/" aria-label="Amartya Dutta — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/amartyad/" aria-label="Amartya Dutta — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://x.com/amadutx" aria-label="Amartya Dutta — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/SepidehFatemi_upd.jpg' | relative_url }}" alt="Sepideh Fatemi" loading="lazy"><div class="kgml-person-name">Sepideh Fatemi</div><div class="kgml-person-meta">PhD student<br>Virginia Tech</div><div class="kgml-person-links"><a href="mailto:sepidehfatemi@vt.edu" aria-label="Sepideh Fatemi — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/sepideh-fatemi-046840169/" aria-label="Sepideh Fatemi — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><div class="kgml-portrait kgml-initials" aria-hidden="true">ND</div><div class="kgml-person-name">Nikhil Dhiman</div><div class="kgml-person-meta">PhD student</div><div class="kgml-person-meta">Co-advised with T.M. Murali</div></div>
+    <div class="kgml-person"><div class="kgml-portrait kgml-initials" aria-hidden="true">SD</div><div class="kgml-person-name">Suhrid Das</div><div class="kgml-person-meta">PhD student</div><div class="kgml-person-meta">Co-advised with Xuan Liu</div></div>
+    <div class="kgml-person"><div class="kgml-portrait kgml-initials" aria-hidden="true">SA</div><div class="kgml-person-name">Sneha Aggarwal</div><div class="kgml-person-meta">MS student<br>Virginia Tech</div><div class="kgml-person-meta">Co-advised with T.M. Murali</div></div>
+  </div>
+  <h2>PhD Alumni</h2>
+  <div class="kgml-people-grid">
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/MedhaSawhney.jpg' | relative_url }}" alt="Medha Sawhney" loading="lazy"><div class="kgml-person-name">Medha Sawhney</div><div class="kgml-person-meta">PhD, 2026</div><div class="kgml-first-employment"><span>First employment:</span> Apple Research</div><div class="kgml-person-links"><a href="mailto:sawhney.medha@gmail.com" aria-label="Medha Sawhney — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://sawhney-medha.github.io/" aria-label="Medha Sawhney — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/medha-sawhney" aria-label="Medha Sawhney — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/medha_sawhney" aria-label="Medha Sawhney — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/BlessyAntony_upd.jpg' | relative_url }}" alt="Blessy Antony" loading="lazy"><div class="kgml-person-name">Blessy Antony</div><div class="kgml-person-meta">PhD, 2025</div><div class="kgml-first-employment"><span>First employment:</span> Postdoctoral Fellow, COMPASS Center, Virginia Tech</div><div class="kgml-person-links"><a href="https://www.linkedin.com/in/blessyantony9/" aria-label="Blessy Antony — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/maruf_upd.jpg' | relative_url }}" alt="Md Abdullah Al Maruf" loading="lazy"><div class="kgml-person-name">Md Abdullah Al Maruf</div><div class="kgml-person-meta">PhD, 2024</div><div class="kgml-first-employment"><span>First employment:</span> Amazon Research</div><div class="kgml-person-links"><a href="mailto:marufm@vt.edu" aria-label="M Maruf — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://sammarfy.github.io/" aria-label="M Maruf — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/samu14792" aria-label="M Maruf — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/sammarfy" aria-label="M Maruf — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Arka_pic-upd.jpg' | relative_url }}" alt="Arka Daw" loading="lazy"><div class="kgml-person-name">Arka Daw</div><div class="kgml-person-meta">PhD, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Distinguished Staff Fellow, Oak Ridge National Laboratory</div><div class="kgml-person-links"><a href="mailto:dawa@ornl.gov" aria-label="Arka Daw — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://people.cs.vt.edu/darka/" aria-label="Arka Daw — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/arka-daw/" aria-label="Arka Daw — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/arkadaw_" aria-label="Arka Daw — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Moe.png' | relative_url }}" alt="Mohannad Elhamod" loading="lazy"><div class="kgml-person-name">Mohannad Elhamod</div><div class="kgml-person-meta">PhD, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Clinical Assistant Professor, Boston University</div><div class="kgml-person-links"><a href="mailto:elhamod@vt.edu" aria-label="Mohannad Elhamod — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://wordpress.cs.vt.edu/elhamod/" aria-label="Mohannad Elhamod — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/mohannadelhamod" aria-label="Mohannad Elhamod — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a> <a href="https://twitter.com/ElhamodMohannad" aria-label="Mohannad Elhamod — X" title="X"><i class="fab fa-twitter" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><img class="kgml-portrait" src="{{ '/assets/img/Jie_upd.jpg' | relative_url }}" alt="Jie Bu" loading="lazy"><div class="kgml-person-name">Jie Bu</div><div class="kgml-person-meta">PhD, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Apple Research</div><div class="kgml-person-links"><a href="mailto:jayroxis@vt.edu" aria-label="Jie Bu — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://bit.ly/3h3GvFs" aria-label="Jie Bu — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/jie-bu-420692194" aria-label="Jie Bu — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div>
+    <div class="kgml-person"><div class="kgml-portrait kgml-initials" aria-hidden="true">NM</div><div class="kgml-person-name">Nikhil Muralidhar</div><div class="kgml-person-meta">PhD, 2022</div><div class="kgml-first-employment"><span>First employment:</span> Tenure-track Assistant Professor, Stevens Institute of Technology</div></div>
+  </div>
+  <h2>Master's Alumni</h2>
+  <div class="kgml-masters-grid">
+    <div class="kgml-master"><div><div class="kgml-person-name">Aanish Pradhan</div><div class="kgml-person-meta">MS, 2025</div><div class="kgml-first-employment"><span>First employment:</span> CACI International Inc.</div><div class="kgml-person-links"><a href="mailto:aanishp01@vt.edu" aria-label="Aanish Pradhan — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://aanish-pradhan.github.io" aria-label="Aanish Pradhan — Website" title="Website"><i class="fas fa-globe" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/aanishpradhan" aria-label="Aanish Pradhan — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Harish Babu Manogaran</div><div class="kgml-person-meta">MS, 2024</div><div class="kgml-first-employment"><span>First employment:</span> Stealth Startup in California on AR + AI</div><div class="kgml-person-links"><a href="mailto:harishbabu@vt.edu" aria-label="Harishbabu Manogaran — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/harish-babu-m/" aria-label="Harishbabu Manogaran — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Suredrabikram Thapa</div><div class="kgml-person-meta">MS, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Research Faculty, Virginia Tech Transportation Institute</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Naveen Gupta</div><div class="kgml-person-meta">MS, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Hughes Network</div><div class="kgml-person-links"><a href="mailto:naveengupta@vt.edu" aria-label="Naveen Gupta — Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/naveengupta1729" aria-label="Naveen Gupta — LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Hirva Bhagat</div><div class="kgml-person-meta">MS, 2023</div><div class="kgml-first-employment"><span>First employment:</span> Goldman Sachs</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Prathamesh Kalyan Mandke</div><div class="kgml-person-meta">MEng, 2021</div><div class="kgml-first-employment"><span>First employment:</span> Qualcomm</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Reza Sepasdar</div><div class="kgml-person-meta">MS, 2021</div><div class="kgml-first-employment"><span>First employment:</span> IMS Engineers</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Ioannis Papakis</div><div class="kgml-person-meta">MS, 2021</div><div class="kgml-first-employment"><span>First employment:</span> Bertrandt</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Arya Shahadi</div><div class="kgml-person-meta">MS, 2021</div><div class="kgml-first-employment"><span>First employment:</span> Lowe’s</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Sandhya Bhaskar</div><div class="kgml-person-meta">MS, 2020</div><div class="kgml-first-employment"><span>First employment:</span> Ford Research</div></div></div>
+    <div class="kgml-master"><div><div class="kgml-person-name">Zheng Li</div><div class="kgml-person-meta">MS, 2020</div><div class="kgml-first-employment"><span>First employment:</span> Vanguard</div></div></div>
+  </div>
+</div>
