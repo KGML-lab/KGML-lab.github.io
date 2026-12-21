@@ -39,9 +39,15 @@ We are studying how self-refinement through reasoning can enable multimodal LLMs
 {% endfor %}
 
 ### Papers
+{% comment %}
 <div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
     <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://arxiv.org/pdf/2607.15374#page=1">
         <img src="/assets/img/publication_preview/visual-grounding-mug.png" alt="The model locates a mug first and then marks its handle." width="150" style="height: auto;">
+    </a>
+{% endcomment %}
+<div style="margin-bottom: 20px;">
+    <a class="d-block mb-3" href="https://arxiv.org/pdf/2607.15374#page=1">
+        <img class="img-fluid w-100" src="https://github.com/sajeedmehrab/op-hrg/raw/main/assets/teaser.png" width="2484" height="542" alt="The model locates a mug, inspects a crop of its handle, and refines the bounding box around the handle.">
     </a>
     <div>
         <h2 style="margin: 0; font-size: 16px;">Reasoning-Guided Part-Level Visual Grounding via Reinforcement Learning</h2>
