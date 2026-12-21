@@ -1,7 +1,8 @@
 ---
 layout: page
 title: Visual Grounding in Multimodal LLMs
-description: We study how multimodal large language models locate objects and their parts from phrases such as “the mug’s handle.”
+# Previous description: We study how multimodal large language models locate objects and their parts from phrases such as “the mug’s handle.”
+description: We study how multimodal LLMs visually ground/locate natural language queries, improving grounding abilities through reasoning, post-training, self-critique and refinement.
 img: assets/img/visual-grounding.png
 importance: 1
 related_publications: false
