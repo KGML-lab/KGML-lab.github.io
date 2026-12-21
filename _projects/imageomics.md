@@ -12,6 +12,51 @@ This work is supported by a $15M NSF grant to create a <a href="https://imageomi
 
 
 ### Papers:
+<div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
+    <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://proceedings.iclr.cc/paper_files/paper/2025/file/7132143ea6ec311a5fbefbdf83b26584-Paper-Conference.pdf#page=1">
+        <img src="/assets/img/publication_preview/hcomp-birds.png" alt="Four bird species with matching tail regions highlighted and enlarged" width="150" style="height: auto;">
+    </a>
+    <div>
+        <h2 style="margin: 0; font-size: 16px;">What Do You See in Common? Learning Hierarchical Prototypes over Tree-of-Life to Discover Evolutionary Traits</h2>
+        <p style="margin: 0; font-size: 14px; color: #666;">Harish Babu Manogaran, M. Maruf, Arka Daw, Kazi Sajeed Mehrab, …, Anuj Karpatne</p>
+        <p style="margin: 0; font-size: 12px; color: #666;">International Conference on Learning Representations (ICLR 2025)</p>
+        <p style="margin: 0; font-size: 12px;">
+            <a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/7132143ea6ec311a5fbefbdf83b26584-Abstract-Conference.html">Paper</a> |
+            <a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/7132143ea6ec311a5fbefbdf83b26584-Paper-Conference.pdf">PDF</a>
+        </p>
+    </div>
+</div>
+
+<div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
+    <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/eced4a5fbc776e81b45e2f72447f0164-Paper-Datasets_and_Benchmarks_Track.pdf#page=1">
+        <img src="/assets/img/publication_preview/vlm4bio-organisms.png" alt="Examples of birds, butterflies, and fish from the VLM4Bio dataset" width="150" style="height: auto;">
+    </a>
+    <div>
+        <h2 style="margin: 0; font-size: 16px;">VLM4Bio: A Benchmark Dataset to Evaluate Pretrained Vision-Language Models for Trait Discovery from Biological Images</h2>
+        <p style="margin: 0; font-size: 14px; color: #666;">M. Maruf, Arka Daw, Kazi Sajeed Mehrab, Harish Babu Manogaran, …, Anuj Karpatne</p>
+        <p style="margin: 0; font-size: 12px; color: #666;">Neural Information Processing Systems (NeurIPS 2024), Datasets and Benchmarks Track</p>
+        <p style="margin: 0; font-size: 12px;">
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/eced4a5fbc776e81b45e2f72447f0164-Abstract-Datasets_and_Benchmarks_Track.html">Paper</a> |
+            <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/eced4a5fbc776e81b45e2f72447f0164-Paper-Datasets_and_Benchmarks_Track.pdf">PDF</a>
+        </p>
+    </div>
+</div>
+
+<div class="d-flex flex-column flex-sm-row align-items-start" style="margin-bottom: 20px;">
+    <a class="flex-shrink-0 mb-2 mb-sm-0" style="margin-right: 20px;" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chowdhury_Prompt-CAM_Making_Vision_Transformers_Interpretable_for_Fine-Grained_Analysis_CVPR_2025_paper.pdf#page=7">
+        <img src="/assets/img/publication_preview/prompt-cam-attention.png" alt="Bird and dog photos beside attention maps highlighting their distinguishing features" width="150" style="height: auto;">
+    </a>
+    <div>
+        <h2 style="margin: 0; font-size: 16px;">Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis</h2>
+        <p style="margin: 0; font-size: 14px; color: #666;">Arpita Chowdhury, Dipanjyoti Paul, Zheda Mai, Jianyang Gu, Ziheng Zhang, Kazi Sajeed Mehrab, …, Anuj Karpatne, Tanya Berger-Wolf, Yu Su, Wei-Lun Chao</p>
+        <p style="margin: 0; font-size: 12px; color: #666;">Conference on Computer Vision and Pattern Recognition (CVPR 2025)</p>
+        <p style="margin: 0; font-size: 12px;">
+            <a href="https://ieeexplore.ieee.org/abstract/document/11093625">Paper</a> |
+            <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chowdhury_Prompt-CAM_Making_Vision_Transformers_Interpretable_for_Fine-Grained_Analysis_CVPR_2025_paper.pdf">PDF</a>
+        </p>
+    </div>
+</div>
+
 <div style="display: flex; align-items: flex-start; margin-bottom: 20px;">
     <div style="flex: 0 0 auto; margin-right: 20px;">
         <img src="/assets/img/publication_preview/phylo_diffusion_architecture.jpg" alt="Thumbnail" style="max-width: 150px; height: auto;">
