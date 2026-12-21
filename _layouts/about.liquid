@@ -104,40 +104,222 @@ layout: default_about
     {% endif %}
     
     <!-- Recent Talks from KGML Lab -->
-    <section class="research-section mt-5" aria-labelledby="kgml-talks-heading">
+    <section class="research-section mt-5" id="kgml-recent-talks" aria-labelledby="kgml-talks-heading">
       <h2 id="kgml-talks-heading">Recent Talks from KGML Lab</h2>
-      <div class="kgml-talk-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.25rem;">
-        <div class="kgml-talk-card" style="min-width:0;">
-          <a href="https://www.youtube.com/watch?v=QtVvFONUhU0" aria-label="Watch From AI for Science to the Science of AI: How Scientific Knowledge Can Guide the Next Generation of Generative AI"><img src="https://i.ytimg.com/vi/QtVvFONUhU0/hqdefault.jpg" alt="Video thumbnail: From AI for Science to the Science of AI: How Scientific Knowledge Can Guide the Next Generation of Generative AI" loading="lazy" class="img-fluid rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;"></a>
-          <h5 class="mt-2 mb-1" style="font-size:1rem;font-weight:600;">From AI for Science to the Science of AI: How Scientific Knowledge Can Guide the Next Generation of Generative AI</h5>
-          <p class="mb-1 small">Anuj Karpatne<br><span class="text-muted">Frontiers of GenAI &amp; Science Workshop, UMN · Aug 2026</span></p>
-          <p class="small mb-0"><a href="https://www.youtube.com/watch?v=QtVvFONUhU0">Video</a></p>
+      <style>
+        #kgml-recent-talks .kgml-talk-carousel {
+          display: flex;
+          align-items: flex-start;
+          gap: .6rem;
+        }
+        #kgml-recent-talks .kgml-talk-track {
+          display: flex;
+          flex: 1 1 auto;
+          min-width: 0;
+          gap: 1.25rem;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          scrollbar-width: thin;
+          padding-bottom: .6rem;
+        }
+        #kgml-recent-talks .kgml-talk-card {
+          flex: 0 0 calc((100% - 1.25rem) / 2);
+          min-width: 0;
+          scroll-snap-align: start;
+          overflow-wrap: break-word;
+        }
+        #kgml-recent-talks .kgml-talk-card h5 {
+          font-size: 1rem;
+          font-weight: 600;
+        }
+        #kgml-recent-talks .kgml-talk-media {
+          width: 100%;
+          aspect-ratio: 16 / 9;
+          overflow: hidden;
+          border-radius: .25rem;
+          position: relative;
+          background: #141414;
+        }
+        #kgml-recent-talks .kgml-talk-play,
+        #kgml-recent-talks .kgml-talk-media iframe {
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          inset: 0;
+          border: 0;
+        }
+        #kgml-recent-talks .kgml-talk-play {
+          display: grid;
+          place-items: center;
+          padding: 0;
+          cursor: pointer;
+          background: #141414;
+        }
+        #kgml-recent-talks .kgml-talk-play[hidden] { display: none; }
+        #kgml-recent-talks .kgml-talk-play img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+        #kgml-recent-talks .kgml-talk-play-icon {
+          position: absolute;
+          display: grid;
+          place-items: center;
+          width: 3.1rem;
+          height: 3.1rem;
+          border-radius: 50%;
+          color: #fff;
+          background: rgba(0, 0, 0, .78);
+          font-size: 1.4rem;
+          padding-left: .12rem;
+          line-height: 1;
+        }
+        #kgml-recent-talks .kgml-talk-play:hover .kgml-talk-play-icon {
+          background: #be1717;
+        }
+        #kgml-recent-talks .kgml-talk-arrow {
+          flex: 0 0 2rem;
+          width: 2rem;
+          height: 2.5rem;
+          margin-top: clamp(1rem, 9vw, 5.5rem);
+          padding: 0;
+          border: 0;
+          border-radius: .25rem;
+          color: #fff;
+          background: rgba(0, 0, 0, .66);
+          font-size: 1.3rem;
+          line-height: 1;
+          cursor: pointer;
+        }
+        #kgml-recent-talks .kgml-talk-arrow:hover:not(:disabled) { background: rgba(0, 0, 0, .9); }
+        #kgml-recent-talks .kgml-talk-arrow:disabled { opacity: .35; cursor: default; }
+        #kgml-recent-talks button:focus-visible { outline: 2px solid var(--global-theme-color, #b509ac); outline-offset: 3px; }
+        @media (max-width: 650px) {
+          #kgml-recent-talks .kgml-talk-card { flex-basis: 100%; }
+          #kgml-recent-talks .kgml-talk-carousel { gap: .35rem; }
+          #kgml-recent-talks .kgml-talk-arrow { flex-basis: 1.65rem; width: 1.65rem; margin-top: clamp(1rem, 19vw, 6rem); }
+        }
+      </style>
+      <div class="kgml-talk-carousel">
+        <button type="button" class="kgml-talk-arrow" data-direction="-1" aria-label="Previous talk" aria-controls="kgml-talk-track" disabled>&#10094;</button>
+        <div class="kgml-talk-track" id="kgml-talk-track" role="list" aria-label="Talk videos" tabindex="0">
+          <article class="kgml-talk-card" role="listitem">
+            <div class="kgml-talk-media">
+              <button type="button" class="kgml-talk-play" data-video-id="QtVvFONUhU0" aria-label="Play From AI for Science to the Science of AI: How Scientific Knowledge Can Guide the Next Generation of Generative AI">
+                <img src="https://i.ytimg.com/vi/QtVvFONUhU0/hqdefault.jpg" alt="" loading="lazy">
+                <span class="kgml-talk-play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <h5 class="mt-2 mb-1">From AI for Science to the Science of AI: How Scientific Knowledge Can Guide the Next Generation of Generative AI</h5>
+            <p class="mb-1 small">Anuj Karpatne<br><span class="text-muted">Frontiers of GenAI &amp; Science Workshop, UMN · Aug 2026</span></p>
+            <p class="small mb-0"><a href="https://www.youtube.com/watch?v=QtVvFONUhU0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+          </article>
+          <article class="kgml-talk-card" role="listitem">
+            <div class="kgml-talk-media">
+              <button type="button" class="kgml-talk-play" data-video-id="jOj9jnXq_TQ" aria-label="Play Tree-of-Life Meets AI: Knowledge-guided Generative Models for Understanding Species Evolution">
+                <img src="https://i.ytimg.com/vi/jOj9jnXq_TQ/hqdefault.jpg" alt="" loading="lazy">
+                <span class="kgml-talk-play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <h5 class="mt-2 mb-1">Tree-of-Life Meets AI: Knowledge-guided Generative Models for Understanding Species Evolution</h5>
+            <p class="mb-1 small">Mridul Khurana<br><span class="text-muted">Voxel51 · Nov 2024</span></p>
+            <p class="small mb-0"><a href="https://www.youtube.com/watch?v=jOj9jnXq_TQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+          </article>
+          <article class="kgml-talk-card" role="listitem">
+            <div class="kgml-talk-media">
+              <button type="button" class="kgml-talk-play" data-video-id="VhDTK_qwJhw" aria-label="Play Generative AI for Science and Engineering: Foundations, Frontiers, and the Role of Scientific Knowledge — Part 3">
+                <img src="https://i.ytimg.com/vi/VhDTK_qwJhw/hqdefault.jpg" alt="" loading="lazy">
+                <span class="kgml-talk-play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <h5 class="mt-2 mb-1">Generative AI for Science and Engineering: Foundations, Frontiers, and the Role of Scientific Knowledge — Part 3</h5>
+            <p class="mb-1 small">Anuj Karpatne and Aryan Deshwal<br><span class="text-muted">GenAI for Science &amp; Engineering Workshop, UMN · Feb 2026</span></p>
+            <p class="small mb-0"><a href="https://www.youtube.com/watch?v=VhDTK_qwJhw" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+          </article>
+          <article class="kgml-talk-card" role="listitem">
+            <div class="kgml-talk-media">
+              <button type="button" class="kgml-talk-play" data-video-id="cB6jDcP-VTs" aria-label="Play Foundations and Frontiers for Generative AI in Science and Engineering — Part 3">
+                <img src="https://i.ytimg.com/vi/cB6jDcP-VTs/hqdefault.jpg" alt="" loading="lazy">
+                <span class="kgml-talk-play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <h5 class="mt-2 mb-1">Foundations and Frontiers for Generative AI in Science and Engineering — Part 3</h5>
+            <p class="mb-1 small">Anuj Karpatne, Aryan Deshwal and Jana Doppa<br><span class="text-muted">GenAI4Science Workshop, UMN · Aug 2025</span></p>
+            <p class="small mb-0"><a href="https://www.youtube.com/watch?v=cB6jDcP-VTs" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> · <a href="https://docs.google.com/presentation/d/e/2PACX-1vRf0qNZbq3oewYDGJnTLe7SVooNPPtjvRd2dxx-H2z7uJhBW14GIFajGQ4z6b7Prw/pub?start=false&amp;loop=false&amp;delayms=3000">Slides</a></p>
+          </article>
+          <article class="kgml-talk-card" role="listitem">
+            <div class="kgml-talk-media">
+              <button type="button" class="kgml-talk-play" data-video-id="5bFEnWXCAfY" aria-label="Play Current State and Future Prospects of Research in KGML">
+                <img src="https://i.ytimg.com/vi/5bFEnWXCAfY/hqdefault.jpg" alt="" loading="lazy">
+                <span class="kgml-talk-play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <h5 class="mt-2 mb-1">Current State and Future Prospects of Research in KGML</h5>
+            <p class="mb-1 small">Anuj Karpatne<br><span class="text-muted">KGML2024 Workshop, UMN · 2024</span></p>
+            <p class="small mb-0"><a href="https://www.youtube.com/watch?v=5bFEnWXCAfY" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+          </article>
         </div>
-        <div class="kgml-talk-card" style="min-width:0;">
-          <a href="https://www.youtube.com/watch?v=k6bjRgTfrCs" aria-label="Watch Generative AI for Science and Engineering: Foundations, Frontiers, and the Role of Scientific Knowledge"><img src="https://i.ytimg.com/vi/k6bjRgTfrCs/hqdefault.jpg" alt="Video thumbnail: Generative AI for Science and Engineering: Foundations, Frontiers, and the Role of Scientific Knowledge" loading="lazy" class="img-fluid rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;"></a>
-          <h5 class="mt-2 mb-1" style="font-size:1rem;font-weight:600;">Generative AI for Science and Engineering: Foundations, Frontiers, and the Role of Scientific Knowledge</h5>
-          <p class="mb-1 small">Anuj Karpatne and Aryan Deshwal<br><span class="text-muted">GenAI for Science &amp; Engineering Workshop, UMN · Feb 2026</span></p>
-          <p class="small mb-0">Videos: <a href="https://www.youtube.com/watch?v=k6bjRgTfrCs">Part 1</a> · <a href="https://www.youtube.com/watch?v=PFr_tEyryRI">Part 2</a> · <a href="https://www.youtube.com/watch?v=VhDTK_qwJhw">Part 3</a></p>
-        </div>
-        <div class="kgml-talk-card" style="min-width:0;">
-          <a href="https://www.youtube.com/watch?v=cfpwamS0cQ4" aria-label="Watch Foundations and Frontiers for Generative AI in Science and Engineering"><img src="https://i.ytimg.com/vi/cfpwamS0cQ4/hqdefault.jpg" alt="Video thumbnail: Foundations and Frontiers for Generative AI in Science and Engineering" loading="lazy" class="img-fluid rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;"></a>
-          <h5 class="mt-2 mb-1" style="font-size:1rem;font-weight:600;">Foundations and Frontiers for Generative AI in Science and Engineering</h5>
-          <p class="mb-1 small">Anuj Karpatne, Aryan Deshwal and Jana Doppa<br><span class="text-muted">GenAI4Science Workshop, UMN · Aug 2025</span></p>
-          <p class="small mb-0">Videos: <a href="https://www.youtube.com/watch?v=cfpwamS0cQ4">Part 1</a> · <a href="https://www.youtube.com/watch?v=fEOcjmjeXXA">Part 2</a> · <a href="https://www.youtube.com/watch?v=cB6jDcP-VTs">Part 3</a> · <a href="https://docs.google.com/presentation/d/e/2PACX-1vRf0qNZbq3oewYDGJnTLe7SVooNPPtjvRd2dxx-H2z7uJhBW14GIFajGQ4z6b7Prw/pub?start=false&amp;loop=false&amp;delayms=3000">Slides</a></p>
-        </div>
-        <div class="kgml-talk-card" style="min-width:0;">
-          <a href="https://www.youtube.com/watch?v=jOj9jnXq_TQ" aria-label="Watch Tree-of-Life Meets AI: Knowledge-guided Generative Models for Understanding Species Evolution"><img src="https://i.ytimg.com/vi/jOj9jnXq_TQ/hqdefault.jpg" alt="Video thumbnail: Tree-of-Life Meets AI: Knowledge-guided Generative Models for Understanding Species Evolution" loading="lazy" class="img-fluid rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;"></a>
-          <h5 class="mt-2 mb-1" style="font-size:1rem;font-weight:600;">Tree-of-Life Meets AI: Knowledge-guided Generative Models for Understanding Species Evolution</h5>
-          <p class="mb-1 small">Mridul Khurana<br><span class="text-muted">Voxel51 · Nov 2024</span></p>
-          <p class="small mb-0"><a href="https://www.youtube.com/watch?v=jOj9jnXq_TQ">Video</a></p>
-        </div>
-        <div class="kgml-talk-card" style="min-width:0;">
-          <a href="https://www.youtube.com/watch?v=5bFEnWXCAfY" aria-label="Watch Current State and Future Prospects of Research in KGML"><img src="https://i.ytimg.com/vi/5bFEnWXCAfY/hqdefault.jpg" alt="Video thumbnail: Current State and Future Prospects of Research in KGML" loading="lazy" class="img-fluid rounded" style="width:100%;aspect-ratio:16/9;object-fit:cover;"></a>
-          <h5 class="mt-2 mb-1" style="font-size:1rem;font-weight:600;">Current State and Future Prospects of Research in KGML</h5>
-          <p class="mb-1 small">Anuj Karpatne<br><span class="text-muted">KGML2024 Workshop, UMN · 2024</span></p>
-          <p class="small mb-0"><a href="https://www.youtube.com/watch?v=5bFEnWXCAfY">Video</a></p>
-        </div>
+        <button type="button" class="kgml-talk-arrow" data-direction="1" aria-label="Next talk" aria-controls="kgml-talk-track">&#10095;</button>
       </div>
+      <script>
+        (function () {
+          var section = document.getElementById('kgml-recent-talks');
+          if (!section) return;
+          var track = section.querySelector('.kgml-talk-track');
+          var previous = section.querySelector('[data-direction="-1"]');
+          var next = section.querySelector('[data-direction="1"]');
+          var active = null;
+          function updateArrows() {
+            previous.disabled = track.scrollLeft <= 2;
+            next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+          }
+          function stopPlayback() {
+            if (!active) return;
+            active.frame.remove();
+            active.button.hidden = false;
+            active = null;
+          }
+          function move(direction) {
+            var first = track.querySelector('.kgml-talk-card');
+            var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+            stopPlayback();
+            track.scrollBy({
+              left: direction * (first.getBoundingClientRect().width + gap),
+              behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+            });
+          }
+          previous.addEventListener('click', function () { move(-1); });
+          next.addEventListener('click', function () { move(1); });
+          track.addEventListener('scroll', updateArrows, { passive: true });
+          window.addEventListener('resize', updateArrows);
+          section.querySelectorAll('.kgml-talk-play').forEach(function (button) {
+            button.addEventListener('click', function () {
+              stopPlayback();
+              var frame = document.createElement('iframe');
+              frame.src = 'https://www.youtube-nocookie.com/embed/' + button.dataset.videoId + '?autoplay=1&rel=0';
+              frame.title = button.getAttribute('aria-label').replace(/^Play /, '');
+              frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+              frame.referrerPolicy = 'strict-origin-when-cross-origin';
+              frame.allowFullscreen = true;
+              button.hidden = true;
+              button.parentElement.appendChild(frame);
+              active = { frame: frame, button: button };
+              frame.focus();
+            });
+          });
+          if ('IntersectionObserver' in window) {
+            var observer = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (active && entry.target.contains(active.frame) && entry.intersectionRatio < .15) {
+                  stopPlayback();
+                }
+              });
+            }, { root: track, threshold: .15 });
+            track.querySelectorAll('.kgml-talk-card').forEach(function (card) { observer.observe(card); });
+          }
+          updateArrows();
+        })();
+      </script>
     </section>
     {% comment %}
     <!-- Projects -->
