@@ -37,7 +37,8 @@ profiles:
 
   - align: left
     type: student
-    name: Kazi Sajeed Mehrab
+    name: Kazi Mehrab
+    full_name: Kazi Sajeed Mehrab
     degree: PhD Student (Co-advised by Chris Thomas)
     image: Kazi-Sajeed-Mehrab_upd.jpg
     content: about/about_sepideh.md
