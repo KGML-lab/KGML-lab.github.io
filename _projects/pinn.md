@@ -39,3 +39,19 @@ This is a collaborative project with computer scientists and physicists from Vir
         </p>
     </div>
 </div>
+
+<div style="display: flex; align-items: flex-start; margin-bottom: 20px;">
+    <div style="flex: 0 0 auto; margin-right: 20px;">
+        <img src="/assets/img/publication_preview/prisma_teaser.png" alt="Thumbnail" style="max-width: 150px; height: auto;">
+    </div>
+    <div style="flex: 1 1 auto;">
+        <h2 style="margin: 0; font-size: 16px;">PRISMA: Improving the Accuracy–Latency Frontier of Diffusion-based PDE Solvers Using Physics-Informed Spectral Attention</h2>
+        <p style="margin: 0; font-size: 14px; color: #666;">Medha Sawhney, Abhilash Neog, Mridul Khurana, Anuj Karpatne</p>
+        <p style="margin: 0; font-size: 12px; color: #666;">TMLR, 2026</p>
+        <p style="margin: 0; font-size: 12px; color: #007bff;">
+            <a href="https://arxiv.org/abs/2512.01370">Paper</a> |
+            <a href="https://kgml-lab.github.io/projects/PRISMA/" style="text-decoration: none;">Website</a> |
+            <a href="https://github.com/KGML-lab/PRISMA" style="text-decoration: none;">Github</a>
+        </p>
+    </div>
+</div>
